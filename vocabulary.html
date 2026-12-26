@@ -11,24 +11,34 @@
 </style>
 </head>
 <body><div class="shell">
-<header class="top"><div class="brand">ENGLISH FOR <b>CANADA</b> <span class="muted">/ ALEXEY</span></div><div class="mode-label">Vocabulary · local progress</div></header>
+<header class="top"><div class="brand">ENGLISH FOR <b>CANADA</b> <span class="muted">/ ALEXEY</span></div><div class="mode-label">Vocabulary · cloud sync</div></header>
 <section class="hero"><div class="eyebrow">ALEXEY / WORD LAB</div><h1>Vocabulary Check<span style="color:#77c7bc">.</span></h1><p>Учимся пользоваться словами, а не просто узнавать перевод. Три успешные проверки — и слово переходит в архив.</p></section>
 <section id="stats" class="stats"></section>
 <div class="layout"><aside class="sidebar" aria-label="Разделы">
 <button class="nav active" data-tab="list">01 · Словарь</button><button class="nav" data-tab="quiz">02 · Проверка</button><button class="nav" data-tab="manage">03 · Управление</button>
-<div class="side-tip"><strong>Прогресс — только в этом браузере</strong>Если Лёша откроет ту же ссылку, его отметки будут отдельными. Изменения в разделе «Управление» не публикуются автоматически.</div>
+<div class="side-tip"><strong>Прогресс — только в этом браузере</strong>Если Лёша откроет ту же ссылку, его отметки будут отдельными. Новые слова появятся у Лёши после сохранения в облако преподавателем.</div>
 </aside><main class="content">
 <section id="tab-list" class="tab"><div class="panel"><h2>Слова на проверке</h2><p class="sub">Отмечай успешные проверки вручную. Слова с 3/3 хранятся в архиве.</p><div class="controls"><input id="search" class="field" placeholder="Найти слово или перевод…"><select id="filter" class="field"><option value="active">На проверке (0–2)</option><option value="all">Все слова</option><option value="new">Новые (0/3)</option><option value="progress">В процессе (1–2/3)</option><option value="archive">Архив (3/3)</option></select><select id="group" class="field"><option value="">Все темы</option></select></div><p id="visible-count" class="flag"></p><div id="words" class="words"></div></div></section>
 <section id="tab-quiz" class="tab hidden"><div class="panel"><h2>Быстрая проверка</h2><p class="sub">Выбери направление и количество карточек. Сначала отвечаем вслух, потом раскрываем перевод.</p><div class="controls"><select id="quiz-direction" class="field"><option value="ru">Русский → English</option><option value="en">English → Русский</option></select><select id="quiz-size" class="field"><option value="10">10 слов</option><option value="15" selected>15 слов</option><option value="20">20 слов</option><option value="999">Все активные</option></select><select id="quiz-group" class="field"><option value="">Все темы</option></select><button id="start-quiz" class="btn primary">Начать проверку</button></div><div id="quiz-area" class="inset"><p class="muted">Нажми «Начать проверку», чтобы открыть карточки.</p></div></div></section>
-<section id="tab-manage" class="tab hidden"><div class="panel"><h2>Управление словарём</h2><p class="sub">Добавляй слова без редактирования HTML-кода. Списки можно переносить между устройствами.</p>
+<section id="tab-manage" class="tab hidden"><div class="panel"><h2>Управление словарём</h2><p class="sub">Добавляй слова без редактирования HTML-кода. При входе преподавателя новые слова синхронизируются с облаком.</p>
+<div class="inset" style="margin-bottom:16px;background:#edf8f7">
+<h3>Общий словарь · Firebase</h3>
+<p>Лёша видит слова без входа. Галочки сохраняются отдельно в каждом браузере. В облако отправляются только слова, переводы, темы и примеры — <b>не отметки проверок</b>.</p>
+<p id="cloud-status" class="notice" style="margin:12px 0">Подключаем облако…</p>
+<div class="controls"><button id="cloud-login" class="btn primary" type="button">Войти через Google (преподаватель)</button><button id="cloud-logout" class="btn hidden" type="button">Выйти</button><button id="cloud-publish" class="btn hidden" type="button">Опубликовать текущий словарь</button></div>
+<div id="cloud-identity" class="small hidden" style="word-break:break-all;border-top:1px solid #cdece5;padding-top:10px">
+<b>Firebase UID:</b> <code id="cloud-uid"></code> <button id="cloud-copy-uid" class="btn tiny" type="button">Копировать UID</button>
+<p class="flag">Этот идентификатор понадобится один раз для настройки прав записи. Он не является паролем.</p>
+</div>
+</div>
 <div class="manage-grid"><div class="inset"><h3>Добавить одно слово</h3><div class="stack"><input id="new-en" class="field" placeholder="English"><input id="new-ru" class="field" placeholder="Перевод"><input id="new-group" class="field" placeholder="Тема (например, Bridge 02)"><button id="add-one" class="btn primary">Добавить слово</button></div></div>
 <div class="inset"><h3>Добавить список</h3><p>Каждое слово с новой строки: <b>English — перевод</b>, <b>English | перевод</b> или табуляция.</p><textarea id="bulk-text" class="field" placeholder="get open — открыться под передачу&#10;protect the puck — прикрывать шайбу"></textarea><input id="bulk-group" class="field" style="width:100%;margin:7px 0" placeholder="Тема для списка (например, Bridge 02)"><button id="bulk-add" class="btn primary">Добавить список</button></div>
 <div class="inset"><h3>Сохранить себе</h3><p>Резервная копия содержит твои личные отметки 0/3–3/3. <b>Не загружай её в публичный GitHub.</b></p><button id="export-backup" class="btn">Скачать личную копию (JSON)</button><p style="margin-top:11px">Восстановление личной копии:</p><input type="file" accept=".json,application/json" id="import-backup" class="field" style="width:100%"></div>
-<div class="inset"><h3>Поделиться списком</h3><p>Этот файл содержит слова и переводы, <b>без отметок проверок</b>. Можно загрузить его на GitHub вместо <code>vocabulary_words.json</code>.</p><button id="export-public" class="btn">Скачать общий список (JSON)</button><p style="margin-top:11px">Добавить слова из чужого списка:</p><input type="file" accept=".json,application/json" id="import-words" class="field" style="width:100%"></div></div>
+<div class="inset"><h3>Экспорт словаря</h3><p>Резервная копия общего словаря без отметок. <b>В облачной версии загружать JSON на GitHub не нужно.</b></p><button id="export-public" class="btn">Скачать общий список (JSON)</button><p style="margin-top:11px">Добавить слова из чужого списка:</p><input type="file" accept=".json,application/json" id="import-words" class="field" style="width:100%"></div></div>
 <div class="divider"></div><button id="reset-progress" class="btn danger">Сбросить все отметки (не слова)</button><p class="flag">Кнопка сбрасывает только результаты проверок в этом браузере, после подтверждения.</p>
 </div></section>
 <div id="notice" class="notice hidden" role="status" aria-live="polite"></div>
-<div class="footer">Alexey English · v1.0 · Данные проверок хранятся локально. Публичный файл словаря не содержит оценок.</div>
+<div class="footer">Alexey English · Cloud preview v1.1 · Отметки локальные, общий список синхронизируется через Firebase.</div>
 </main></div></div>
 <script>
 'use strict';
@@ -50,7 +60,7 @@ function startQuiz(){const grp=$('quiz-group').value,limit=Number($('quiz-size')
 function renderQuiz(){const node=$('quiz-area');if(!quizIds.length){node.innerHTML='<p class="muted">В этой теме нет слов для проверки. Попробуй другую тему.</p>';return}if(quizIndex>=quizIds.length){node.innerHTML=`<div class="eyebrow" style="color:#007f81">ПРОВЕРКА ЗАВЕРШЕНА</div><h2 style="margin:12px 0">${sessionCorrect} успешных · ${sessionSkipped} пропущено</h2><p class="muted">Успешные ответы добавили одну проверку к слову. Прогресс сохранён только в этом браузере.</p><button class="btn primary" id="quiz-again">Новая проверка</button>`;$('quiz-again').onclick=startQuiz;return}
 const w=words.find(x=>x.id===quizIds[quizIndex]);if(!w){quizIndex++;renderQuiz();return}const ru=$('quiz-direction').value==='ru';node.innerHTML=`<div class="flag">Карточка ${quizIndex+1} из ${quizIds.length} · ${esc(w.group)} · ${w.checks}/3</div><div class="progress" style="margin:13px 0 19px"><div style="width:${100*quizIndex/quizIds.length}%"></div></div><div class="eyebrow" style="color:#45898a">${ru?'СКАЖИ ПО-АНГЛИЙСКИ':'ПЕРЕВЕДИ НА РУССКИЙ'}</div><div class="bigword">${esc(ru?w.ru:w.en)}</div>${quizRevealed?`<div class="biganswer">${esc(ru?w.en:w.ru)}</div>${w.example?`<div class="bigexample">${esc(w.example)}</div>`:''}`:'<p class="flag">Ответ пока скрыт</p>'}<div class="quiz-btns">${quizRevealed?'<button class="btn primary" id="quiz-pass">✓ Получилось (+1)</button><button class="btn" id="quiz-skip">Повторить позже</button>':'<button class="btn primary" id="quiz-reveal">Показать ответ</button><button class="btn" id="quiz-skip">Пропустить</button>'}</div>`;if($('quiz-reveal'))$('quiz-reveal').onclick=()=>{quizRevealed=true;renderQuiz()};if($('quiz-skip'))$('quiz-skip').onclick=()=>{sessionSkipped++;quizIndex++;quizRevealed=false;renderQuiz()};if($('quiz-pass'))$('quiz-pass').onclick=()=>{w.checks=Math.min(3,w.checks+1);sessionCorrect++;save();renderStats();renderList();quizIndex++;quizRevealed=false;renderQuiz()}}
 function switchTab(tab){currentTab=tab;document.querySelectorAll('.tab').forEach(el=>el.classList.toggle('hidden',el.id!=='tab-'+tab));document.querySelectorAll('.nav').forEach(el=>el.classList.toggle('active',el.dataset.tab===tab));if(tab==='quiz'&&!quizIds.length)renderQuiz()}
-function addWordsFromText(text,group){let fresh=0,existing=0,bad=0;for(const line of text.split(/\r?\n/)){if(!line.trim())continue;let parts=line.split(/\s*[|\t]\s*|\s+[—–]\s+/);if(parts.length<2){bad++;continue}let en=parts.shift().trim(),ru=parts.join(' | ').trim();if(!en||!ru){bad++;continue}if(words.some(w=>w.en.toLowerCase()===en.toLowerCase())){existing++;continue}words.push(cleanWord({en,ru,group:group||'New words',checks:0}));fresh++}save();render();notify(`Добавлено: ${fresh}. Уже были: ${existing}. Не распознано: ${bad}.`)}
+function addWordsFromText(text,group){let fresh=0,existing=0,bad=0;for(const line of text.split(/\r?\n/)){if(!line.trim())continue;let parts=line.split(/\s*[|\t]\s*|\s+[—–]\s+/);if(parts.length<2){bad++;continue}let en=parts.shift().trim(),ru=parts.join(' | ').trim();if(!en||!ru){bad++;continue}if(words.some(w=>w.en.toLowerCase()===en.toLowerCase())){existing++;continue}words.push(cleanWord({en,ru,group:group||'New words',checks:0}));fresh++}save();render();if(fresh)window.dispatchEvent(new Event("alexey:new-words"));notify(`Добавлено: ${fresh}. Уже были: ${existing}. Не распознано: ${bad}.`)}
 function download(name,data){const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)}
 async function fileJson(file){if(!file)return null;try{const data=JSON.parse(await file.text());if(!Array.isArray(data.words))throw Error('В файле нет списка words');return data}catch(e){notify('Не получилось прочитать JSON: '+e.message,true);return null}}
 document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));$('search').oninput=renderList;$('filter').onchange=renderList;$('group').onchange=renderList;$('start-quiz').onclick=startQuiz;$('words').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)setChecks(b.dataset.id,Number(b.dataset.n))});
@@ -61,5 +71,86 @@ $('export-public').onclick=()=>download('vocabulary_words.json',{format:'alexey-
 $('import-backup').onchange=async e=>{const data=await fileJson(e.target.files[0]);e.target.value='';if(!data)return;if(!confirm('Восстановить личную копию? Текущие отметки в этом браузере будут заменены.'))return;words=data.words.map(cleanWord).filter(Boolean);save();render();notify('Личная копия восстановлена: '+words.length+' слов.')};
 $('import-words').onchange=async e=>{const data=await fileJson(e.target.files[0]);e.target.value='';if(!data)return;const n=mergeBase(data);notify('Новых слов добавлено: '+n+'. Текущие проверки сохранены.')};
 $('reset-progress').onclick=()=>{if(!confirm('Сбросить ВСЕ отметки проверок в этом браузере? Слова останутся.'))return;words.forEach(w=>w.checks=0);save();render();notify('Отметки сброшены. Слова сохранены.')};
+window.alexeyVocab = {getWords:()=>words.map(w=>({...w})),mergeBase};
 initialize();
+</script>
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js';
+import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js';
+import { getFirestore, doc, onSnapshot, setDoc, serverTimestamp } from 'https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js';
+const config = {
+  apiKey: 'AIzaSyDx4afHFCM_-RbgpUhfRU0f5RIQ7KnAh_A',
+  authDomain: 'henghek.firebaseapp.com',
+  projectId: 'henghek',
+  storageBucket: 'henghek.firebasestorage.app',
+  messagingSenderId: '222554824843',
+  appId: '1:222554824843:web:3b5b56f47b6c3a29f4748e'
+};
+const app=initializeApp(config);
+const auth=getAuth(app), db=getFirestore(app);
+const publicRef=doc(db,'vocabulary','published');
+const s=document.getElementById('cloud-status');
+const login=document.getElementById('cloud-login');
+const logout=document.getElementById('cloud-logout');
+const publish=document.getElementById('cloud-publish');
+const identity=document.getElementById('cloud-identity');
+const uid=document.getElementById('cloud-uid');
+let signedIn=null, remoteReady=false, unsubscribe=null, inFlight=false, publishTimer=null;
+function status(msg,bad=false){s.textContent=msg;s.className='notice'+(bad?' error':'');}
+function startListening(){
+  if(unsubscribe)unsubscribe();
+  remoteReady=false;
+  unsubscribe=onSnapshot(publicRef,snap=>{
+    remoteReady=true;
+    if(snap.exists()){
+      const data=snap.data();
+      const source=Array.isArray(data.words)?data.words:[];
+      window.alexeyVocab.mergeBase({words:source});
+      status('Облако подключено: '+source.length+' слов. Изменения появятся у всех, отметки останутся личными.');
+    }else{
+      status('Облако подключено, но словарь ещё не опубликован. Войди через Google и нажми «Опубликовать текущий словарь».');
+    }
+  },err=>{
+    remoteReady=false;
+    status('Облако пока недоступно ('+(err.code||'ошибка')+'). До настройки правил доступен прежний словарь из GitHub.',true);
+  });
+}
+async function saveCloud(auto=false){
+  if(inFlight)return;
+  if(!signedIn){if(!auto)status('Для публикации войди через Google.',true);return;}
+  if(!remoteReady){if(!auto)status('Сначала настрой права Firestore и дождись подключения облака.',true);return;}
+  const list=window.alexeyVocab.getWords().map(w=>({id:w.id,en:w.en,ru:w.ru,group:w.group,example:w.example}));
+  if(list.length>5000){status('Список слишком большой для одного документа — потребуется разделение.',true);return;}
+  inFlight=true;publish.disabled=true;
+  try{
+    await setDoc(publicRef,{format:'alexey-vocabulary-cloud-v1',words:list,updatedAt:serverTimestamp()});
+    status('Словарь опубликован: '+list.length+' слов. Лёша увидит их по прежней ссылке после перехода на облачную версию.');
+  }catch(err){status('Не получилось опубликовать: '+(err.code||err.message)+'. Проверь правила Firestore и свой UID.',true);}
+  finally{inFlight=false;publish.disabled=false;}
+}
+login.addEventListener('click',async()=>{
+  try{await signInWithPopup(auth,new GoogleAuthProvider());}
+  catch(err){status('Вход не выполнен: '+(err.code||err.message),true);}
+});
+logout.addEventListener('click',async()=>{try{await signOut(auth)}catch(err){status('Ошибка выхода: '+err.message,true)}});
+publish.addEventListener('click',()=>saveCloud());
+document.getElementById('cloud-copy-uid').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(uid.textContent);status('UID скопирован. Его можно вставить в правила Firestore.');}
+  catch{status('UID показан на странице — выдели его и скопируй вручную.');}
+});
+onAuthStateChanged(auth,user=>{
+  signedIn=user;
+  login.classList.toggle('hidden',!!user);
+  logout.classList.toggle('hidden',!user);
+  publish.classList.toggle('hidden',!user);
+  identity.classList.toggle('hidden',!user);
+  uid.textContent=user?.uid||'';
+  // Reconnect after sign-in because initial reads may have been denied by Production Rules.
+  startListening();
+});
+window.addEventListener('alexey:new-words',()=>{
+  if(!signedIn||!remoteReady)return;
+  clearTimeout(publishTimer);
+  publishTimer=setTimeout(()=>saveCloud(true),800);
+});
 </script></body></html>
