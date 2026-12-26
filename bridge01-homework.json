@@ -1,0 +1,770 @@
+{
+  "format": "alexey-homework-v1",
+  "id": "bridge01",
+  "title": "Bridge 01 — Real Talk at the Rink",
+  "subtitle": "Homework Pack · 3 independent blocks",
+  "instructions": "Выполняй блоки в своём темпе. Нажми «Проверить упражнение», исправь ошибки, затем скачай отчёт для преподавателя. Задания с развёрнутым ответом проверяются преподавателем. Голосовые сообщения отправляй отдельно.",
+  "blocks": [
+    {
+      "id": "hw1",
+      "title": "HW-B01.1 · New vocabulary & everyday team life",
+      "note": "После usually / often — Present Simple; с now — Present Continuous. Используй новые выражения в своих фразах.",
+      "sections": [
+        {
+          "id": "a",
+          "kind": "cloze",
+          "title": "A · Complete the phrase",
+          "hint": "Вставь выражение из списка.",
+          "bank": [
+            "catch up with",
+            "get to know",
+            "fit in",
+            "feel left out",
+            "up for",
+            "come along",
+            "grab a bite",
+            "make plans",
+            "check in with",
+            "give me a hand",
+            "take turns",
+            "speak up"
+          ],
+          "items": [
+            {
+              "id": "h1a-01",
+              "prompt": "I don’t see Owen often. I want to [[1]] him after practice.",
+              "answers": [
+                [
+                  "catch up with"
+                ]
+              ]
+            },
+            {
+              "id": "h1a-02",
+              "prompt": "I want to [[1]] the new players better.",
+              "answers": [
+                [
+                  "get to know"
+                ]
+              ]
+            },
+            {
+              "id": "h1a-03",
+              "prompt": "I want to [[1]] with my new team.",
+              "answers": [
+                [
+                  "fit in"
+                ]
+              ]
+            },
+            {
+              "id": "h1a-04",
+              "prompt": "I don’t want to [[1]] on the new team.",
+              "answers": [
+                [
+                  "feel left out"
+                ]
+              ]
+            },
+            {
+              "id": "h1a-05",
+              "prompt": "Are you [[1]] a game after practice?",
+              "answers": [
+                [
+                  "up for"
+                ]
+              ]
+            },
+            {
+              "id": "h1a-06",
+              "prompt": "Do you want to [[1]]?",
+              "answers": [
+                [
+                  "come along"
+                ]
+              ]
+            },
+            {
+              "id": "h1a-07",
+              "prompt": "I’m hungry. Can we [[1]]?",
+              "answers": [
+                [
+                  "grab a bite"
+                ]
+              ]
+            },
+            {
+              "id": "h1a-08",
+              "prompt": "We [[1]] for the weekend on Fridays.",
+              "answers": [
+                [
+                  "make plans"
+                ]
+              ]
+            },
+            {
+              "id": "h1a-09",
+              "prompt": "I want to [[1]] my coach after practice.",
+              "answers": [
+                [
+                  "check in with"
+                ]
+              ]
+            },
+            {
+              "id": "h1a-10",
+              "prompt": "Can you [[1]]? I can’t find my locker.",
+              "answers": [
+                [
+                  "give me a hand"
+                ]
+              ]
+            },
+            {
+              "id": "h1a-11",
+              "prompt": "We [[1]] when we practise a new drill.",
+              "answers": [
+                [
+                  "take turns"
+                ]
+              ]
+            },
+            {
+              "id": "h1a-12",
+              "prompt": "I can’t hear you. Please [[1]].",
+              "answers": [
+                [
+                  "speak up"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "choice",
+          "title": "B · Choose the best reply",
+          "hint": "Выбери естественный ответ.",
+          "items": [
+            {
+              "id": "h1b-01",
+              "prompt": "Are you up for a game after practice?",
+              "options": [
+                "Yes, I’m down!",
+                "It’s a team."
+              ],
+              "correct": 0
+            },
+            {
+              "id": "h1b-02",
+              "prompt": "Can you give me a hand?",
+              "options": [
+                "My hand is big.",
+                "Sure, no worries."
+              ],
+              "correct": 1
+            },
+            {
+              "id": "h1b-03",
+              "prompt": "Mind if I join?",
+              "options": [
+                "Not at all. Come along!",
+                "I am at five."
+              ],
+              "correct": 0
+            },
+            {
+              "id": "h1b-04",
+              "prompt": "What are the players doing right now?",
+              "options": [
+                "They protect the puck every day.",
+                "They are protecting the puck."
+              ],
+              "correct": 1
+            },
+            {
+              "id": "h1b-05",
+              "prompt": "Do you usually take turns?",
+              "options": [
+                "Yes, we do.",
+                "Yes, we are."
+              ],
+              "correct": 0
+            },
+            {
+              "id": "h1b-06",
+              "prompt": "Sorry, can you speak up?",
+              "options": [
+                "No, I speak every day.",
+                "Sure. Can you hear me now?"
+              ],
+              "correct": 1
+            },
+            {
+              "id": "h1b-07",
+              "prompt": "Where is Owen?",
+              "options": [
+                "He is on the ice.",
+                "He usually watches games."
+              ],
+              "correct": 0
+            },
+            {
+              "id": "h1b-08",
+              "prompt": "Do you want to grab a bite?",
+              "options": [
+                "I am a bite.",
+                "Sounds like a plan!"
+              ],
+              "correct": 1
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "tf",
+          "title": "C · Micro-reading · Team talk after practice",
+          "reading": "Ben is new to the team. He wants to fit in and get to know his teammates. He usually checks in with his coach after practice. Today the team is practising a new drill. One winger is getting open near the boards. Ben is protecting the puck, and Owen is calling for the puck. After training, the players often grab a bite at the café. Ben wants to come along, so he asks, “Are you up for it?” They say yes.",
+          "items": [
+            {
+              "id": "h1c-01",
+              "prompt": "Ben wants to fit in with his team.",
+              "correct": true
+            },
+            {
+              "id": "h1c-02",
+              "prompt": "Ben never talks to his coach.",
+              "correct": false
+            },
+            {
+              "id": "h1c-03",
+              "prompt": "Ben is protecting the puck now.",
+              "correct": true
+            },
+            {
+              "id": "h1c-04",
+              "prompt": "Owen is calling for the puck.",
+              "correct": true
+            },
+            {
+              "id": "h1c-05",
+              "prompt": "The players usually grab a bite before training.",
+              "correct": false
+            },
+            {
+              "id": "h1c-06",
+              "prompt": "Ben wants to stay at home after practice.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "id": "writing",
+          "kind": "open",
+          "title": "YOUR ENGLISH · Writing",
+          "hint": "Напиши 5 самостоятельных предложений о себе и команде. Используй хотя бы 5 новых выражений из Word Lab.",
+          "items": [
+            {
+              "id": "h1-writing",
+              "prompt": "Your 5 sentences:",
+              "multiline": true
+            }
+          ]
+        },
+        {
+          "id": "voice",
+          "kind": "open",
+          "title": "YOUR ENGLISH · Voice",
+          "hint": "Запиши голосовое сообщение 35–50 секунд: как знакомишься с новыми игроками, что делаешь в команде и какие игровые команды понимаешь. Не читай готовый текст. Отправь аудио преподавателю отдельно.",
+          "items": [
+            {
+              "id": "h1-voice-notes",
+              "prompt": "Мои опорные слова (если нужны):",
+              "multiline": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hw2",
+      "title": "HW-B01.2 · Present Simple / Present Continuous / Questions",
+      "note": "Обычно: do/does + основная форма. Сейчас: am/is/are + -ing. После does смысловой глагол без -s.",
+      "sections": [
+        {
+          "id": "a",
+          "kind": "cloze",
+          "title": "A · Put the verb in the correct form",
+          "hint": "Впиши правильную форму глагола в пропуск.",
+          "items": [
+            {
+              "id": "h2a-01",
+              "prompt": "My teammate usually [[1]] (train) on Wednesdays.",
+              "answers": [
+                [
+                  "trains"
+                ]
+              ]
+            },
+            {
+              "id": "h2a-02",
+              "prompt": "Look! Ben [[1]] (pass) the puck.",
+              "answers": [
+                [
+                  "is passing"
+                ]
+              ]
+            },
+            {
+              "id": "h2a-03",
+              "prompt": "I [[1]] (not / know) the new goalie.",
+              "answers": [
+                [
+                  "don't know",
+                  "do not know"
+                ]
+              ]
+            },
+            {
+              "id": "h2a-04",
+              "prompt": "We [[1]] (not / practise) right now.",
+              "answers": [
+                [
+                  "aren't practising",
+                  "are not practising",
+                  "aren't practicing",
+                  "are not practicing"
+                ]
+              ]
+            },
+            {
+              "id": "h2a-05",
+              "prompt": "The coach often [[1]] (show) a new drill.",
+              "answers": [
+                [
+                  "shows"
+                ]
+              ]
+            },
+            {
+              "id": "h2a-06",
+              "prompt": "What [[1]] Owen [[2]] (do) at the moment?",
+              "answers": [
+                [
+                  "is"
+                ],
+                [
+                  "doing"
+                ]
+              ]
+            },
+            {
+              "id": "h2a-07",
+              "prompt": "What time [[1]] your team [[2]] (start) practice?",
+              "answers": [
+                [
+                  "does"
+                ],
+                [
+                  "start"
+                ]
+              ]
+            },
+            {
+              "id": "h2a-08",
+              "prompt": "They [[1]] (warm up) before every game.",
+              "answers": [
+                [
+                  "warm up"
+                ]
+              ]
+            },
+            {
+              "id": "h2a-09",
+              "prompt": "She [[1]] (play) defence today.",
+              "answers": [
+                [
+                  "is playing"
+                ]
+              ]
+            },
+            {
+              "id": "h2a-10",
+              "prompt": "The players [[1]] (get) ready now.",
+              "answers": [
+                [
+                  "are getting"
+                ]
+              ]
+            },
+            {
+              "id": "h2a-11",
+              "prompt": "He [[1]] (not / have) an extra stick.",
+              "answers": [
+                [
+                  "doesn't have",
+                  "does not have"
+                ]
+              ]
+            },
+            {
+              "id": "h2a-12",
+              "prompt": "[[1]] you usually [[2]] (hang out) after practice?",
+              "answers": [
+                [
+                  "Do"
+                ],
+                [
+                  "hang out"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "title": "B · Build the question",
+          "hint": "Составь полный вопрос с правильным порядком слов.",
+          "items": [
+            {
+              "id": "h2b-01",
+              "prompt": "where / he / usually / train",
+              "answers": [
+                "Where does he usually train?"
+              ]
+            },
+            {
+              "id": "h2b-02",
+              "prompt": "what / she / do / now",
+              "answers": [
+                "What is she doing now?"
+              ]
+            },
+            {
+              "id": "h2b-03",
+              "prompt": "when / your coach / arrive",
+              "answers": [
+                "When does your coach arrive?"
+              ]
+            },
+            {
+              "id": "h2b-04",
+              "prompt": "why / they / wait / now",
+              "answers": [
+                "Why are they waiting now?"
+              ]
+            },
+            {
+              "id": "h2b-05",
+              "prompt": "how often / Owen / play defence",
+              "answers": [
+                "How often does Owen play defence?"
+              ]
+            },
+            {
+              "id": "h2b-06",
+              "prompt": "they / warm up / right now",
+              "answers": [
+                "Are they warming up right now?"
+              ]
+            },
+            {
+              "id": "h2b-07",
+              "prompt": "you / get along with / your team",
+              "answers": [
+                "Do you get along with your team?"
+              ]
+            },
+            {
+              "id": "h2b-08",
+              "prompt": "your teammates / practise / now",
+              "answers": [
+                "Are your teammates practising now?"
+              ]
+            },
+            {
+              "id": "h2b-09",
+              "prompt": "what / you / usually / do / after games",
+              "answers": [
+                "What do you usually do after games?"
+              ]
+            },
+            {
+              "id": "h2b-10",
+              "prompt": "where / the players / meet up / every Friday",
+              "answers": [
+                "Where do the players meet up every Friday?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "text",
+          "title": "C · Error detective",
+          "hint": "Перепиши предложение правильно.",
+          "items": [
+            {
+              "id": "h2c-01",
+              "prompt": "Where she train on Fridays?",
+              "answers": [
+                "Where does she train on Fridays?"
+              ]
+            },
+            {
+              "id": "h2c-02",
+              "prompt": "Are you usually play hockey after school?",
+              "answers": [
+                "Do you usually play hockey after school?"
+              ]
+            },
+            {
+              "id": "h2c-03",
+              "prompt": "He working on his passing now.",
+              "answers": [
+                "He is working on his passing now."
+              ]
+            },
+            {
+              "id": "h2c-04",
+              "prompt": "Does he likes his teammates?",
+              "answers": [
+                "Does he like his teammates?"
+              ]
+            },
+            {
+              "id": "h2c-05",
+              "prompt": "We is warming up today.",
+              "answers": [
+                "We are warming up today."
+              ]
+            },
+            {
+              "id": "h2c-06",
+              "prompt": "Do they skating right now?",
+              "answers": [
+                "Are they skating right now?"
+              ]
+            },
+            {
+              "id": "h2c-07",
+              "prompt": "I am not understand this drill.",
+              "answers": [
+                "I don't understand this drill.",
+                "I do not understand this drill."
+              ]
+            },
+            {
+              "id": "h2c-08",
+              "prompt": "What does he doing now?",
+              "answers": [
+                "What is he doing now?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "writing",
+          "kind": "open",
+          "title": "YOUR ENGLISH · Writing",
+          "hint": "Составь 4 пары предложений на одну тему: что ты обычно делаешь и что делаешь сейчас (или сегодня). Итого 8 предложений.",
+          "items": [
+            {
+              "id": "h2-writing",
+              "prompt": "Your 8 sentences:",
+              "multiline": true
+            }
+          ]
+        },
+        {
+          "id": "voice",
+          "kind": "open",
+          "title": "YOUR ENGLISH · Voice",
+          "hint": "Запиши мини-интервью: 5 вопросов (2 с do/does, 2 с am/is/are, 1 с can). Произнеси их без чтения полного текста. Отправь аудио отдельно.",
+          "items": [
+            {
+              "id": "h2-voice-notes",
+              "prompt": "Мои опорные слова (если нужны):",
+              "multiline": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hw3",
+      "title": "HW-B01.3 · Real communication: team schedule & conversation",
+      "note": "Сначала определи, какая информация нужна; затем строй вопросы: Where? When? What time? How often? What are ... doing?",
+      "sections": [
+        {
+          "id": "a",
+          "kind": "open",
+          "title": "A · Team messages",
+          "hint": "Прочитай чат и ответь кратко. Эти ответы проверит преподаватель: возможны разные корректные формулировки.",
+          "reading": "OWEN: Hey! Are you joining us today?\nBEN: Yes, but I'm waiting for my brother. Where are you?\nOWEN: We're near Rink B. We usually warm up at 4:30, but today we're starting at 4:15.\nBEN: Thanks. What are you working on?\nOWEN: Passing and skating backwards. Are you coming soon?\nBEN: Yes. I'm walking to the arena now.",
+          "items": [
+            {
+              "id": "h3a-01",
+              "prompt": "Where is Owen?"
+            },
+            {
+              "id": "h3a-02",
+              "prompt": "What time do they usually warm up?"
+            },
+            {
+              "id": "h3a-03",
+              "prompt": "What time are they starting today?"
+            },
+            {
+              "id": "h3a-04",
+              "prompt": "What two skills are they working on?"
+            },
+            {
+              "id": "h3a-05",
+              "prompt": "Who is waiting for his brother?"
+            },
+            {
+              "id": "h3a-06",
+              "prompt": "Is Ben already at the rink?"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "kind": "open",
+          "title": "B · Communicative responses",
+          "hint": "Напиши подходящую реплику. Здесь может быть несколько правильных ответов — проверит преподаватель.",
+          "items": [
+            {
+              "id": "h3b-01",
+              "prompt": "You don’t hear the coach. Ask him to repeat."
+            },
+            {
+              "id": "h3b-02",
+              "prompt": "Ask your teammate about his training days."
+            },
+            {
+              "id": "h3b-03",
+              "prompt": "Ask a teammate what she is doing now."
+            },
+            {
+              "id": "h3b-04",
+              "prompt": "Ask how often the team meets after practice."
+            },
+            {
+              "id": "h3b-05",
+              "prompt": "Ask if Owen can skate backwards."
+            },
+            {
+              "id": "h3b-06",
+              "prompt": "Ask where the players are warming up now."
+            },
+            {
+              "id": "h3b-07",
+              "prompt": "Ask whether Ben usually plays defence."
+            },
+            {
+              "id": "h3b-08",
+              "prompt": "Ask the coach what time practice starts."
+            },
+            {
+              "id": "h3b-09",
+              "prompt": "Your teammate invites you to the café. Agree naturally."
+            },
+            {
+              "id": "h3b-10",
+              "prompt": "You don’t understand a word. Ask what it means."
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "kind": "text",
+          "title": "C · Choose Simple or Continuous",
+          "hint": "Составь предложение, сохранив смысл.",
+          "items": [
+            {
+              "id": "h3c-01",
+              "prompt": "Every Monday / Owen / practise passes",
+              "answers": [
+                "Every Monday Owen practises passes.",
+                "Owen practises passes every Monday.",
+                "Every Monday Owen practices passes.",
+                "Owen practices passes every Monday."
+              ]
+            },
+            {
+              "id": "h3c-02",
+              "prompt": "Now / the team / warm up",
+              "answers": [
+                "Now the team is warming up.",
+                "The team is warming up now."
+              ]
+            },
+            {
+              "id": "h3c-03",
+              "prompt": "At the moment / I / wait / for the coach",
+              "answers": [
+                "At the moment I am waiting for the coach.",
+                "I am waiting for the coach at the moment."
+              ]
+            },
+            {
+              "id": "h3c-04",
+              "prompt": "Usually / she / play defence",
+              "answers": [
+                "Usually she plays defence.",
+                "She usually plays defence."
+              ]
+            },
+            {
+              "id": "h3c-05",
+              "prompt": "Now / they / not / take a break",
+              "answers": [
+                "Now they aren't taking a break.",
+                "Now they are not taking a break.",
+                "They aren't taking a break now.",
+                "They are not taking a break now."
+              ]
+            },
+            {
+              "id": "h3c-06",
+              "prompt": "On Fridays / we / meet up",
+              "answers": [
+                "On Fridays we meet up.",
+                "We meet up on Fridays."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "writing",
+          "kind": "open",
+          "title": "YOUR ENGLISH · Writing",
+          "hint": "Напиши 8 реплик чата между новичком и игроком команды. Новичок должен узнать время и место тренировки, задать один вопрос о привычках и один о происходящем сейчас. Собеседник отвечает естественно.",
+          "items": [
+            {
+              "id": "h3-writing",
+              "prompt": "Your team chat:",
+              "multiline": true
+            }
+          ]
+        },
+        {
+          "id": "voice",
+          "kind": "open",
+          "title": "YOUR ENGLISH · Voice",
+          "hint": "Озвучь свой диалог (50–70 секунд) или запиши монолог от имени новичка: что ты выяснил и что команда делает сейчас. Отправь аудио преподавателю отдельно.",
+          "items": [
+            {
+              "id": "h3-voice-notes",
+              "prompt": "Мои опорные слова (если нужны):",
+              "multiline": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

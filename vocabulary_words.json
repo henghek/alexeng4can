@@ -1,0 +1,601 @@
+{
+  "format": "alexey-vocabulary-v1",
+  "revision": "initial-2026-12-26",
+  "words": [
+    {
+      "id": "m07-water",
+      "en": "water",
+      "ru": "вода",
+      "group": "Food 1",
+      "example": "I drink water."
+    },
+    {
+      "id": "m07-juice",
+      "en": "juice",
+      "ru": "сок",
+      "group": "Food 1",
+      "example": "I like juice."
+    },
+    {
+      "id": "m07-milk",
+      "en": "milk",
+      "ru": "молоко",
+      "group": "Food 1",
+      "example": "I have milk."
+    },
+    {
+      "id": "m07-tea",
+      "en": "tea",
+      "ru": "чай",
+      "group": "Food 1",
+      "example": "I drink tea."
+    },
+    {
+      "id": "m07-rice",
+      "en": "rice",
+      "ru": "рис",
+      "group": "Food 1",
+      "example": "I eat rice."
+    },
+    {
+      "id": "m07-pasta",
+      "en": "pasta",
+      "ru": "макароны / паста",
+      "group": "Food 2",
+      "example": "I like pasta."
+    },
+    {
+      "id": "m07-chicken",
+      "en": "chicken",
+      "ru": "курица (мясо)",
+      "group": "Food 2",
+      "example": "I eat chicken."
+    },
+    {
+      "id": "m07-fish",
+      "en": "fish",
+      "ru": "рыба (еда)",
+      "group": "Food 2",
+      "example": "I like fish."
+    },
+    {
+      "id": "m07-egg",
+      "en": "egg",
+      "ru": "яйцо",
+      "group": "Food 2",
+      "example": "I have an egg."
+    },
+    {
+      "id": "m07-vegetables",
+      "en": "vegetables",
+      "ru": "овощи",
+      "group": "Food 2",
+      "example": "I eat vegetables."
+    },
+    {
+      "id": "m07-fruit",
+      "en": "fruit",
+      "ru": "фрукты",
+      "group": "Food 2",
+      "example": "I like fruit."
+    },
+    {
+      "id": "m07-bread",
+      "en": "bread",
+      "ru": "хлеб",
+      "group": "Food 3",
+      "example": "I need bread."
+    },
+    {
+      "id": "m07-pizza",
+      "en": "pizza",
+      "ru": "пицца",
+      "group": "Food 3",
+      "example": "I like pizza."
+    },
+    {
+      "id": "m07-breakfast",
+      "en": "breakfast",
+      "ru": "завтрак",
+      "group": "Meals",
+      "example": "I have breakfast at eight."
+    },
+    {
+      "id": "m07-lunch",
+      "en": "lunch",
+      "ru": "обед",
+      "group": "Meals",
+      "example": "We have lunch at noon."
+    },
+    {
+      "id": "m07-dinner",
+      "en": "dinner",
+      "ru": "ужин",
+      "group": "Meals",
+      "example": "I have dinner at seven."
+    },
+    {
+      "id": "m07-snack",
+      "en": "snack",
+      "ru": "перекус",
+      "group": "Meals",
+      "example": "I need a snack."
+    },
+    {
+      "id": "m07-meal",
+      "en": "meal",
+      "ru": "приём пищи",
+      "group": "Meals",
+      "example": "This is my meal."
+    },
+    {
+      "id": "m07-protein",
+      "en": "protein",
+      "ru": "белок (питательное вещество)",
+      "group": "Meals",
+      "example": "Eggs have protein."
+    },
+    {
+      "id": "m07-hungry",
+      "en": "hungry",
+      "ru": "голодный",
+      "group": "Feelings",
+      "example": "I’m hungry."
+    },
+    {
+      "id": "m07-thirsty",
+      "en": "thirsty",
+      "ru": "испытывающий жажду",
+      "group": "Feelings",
+      "example": "I’m thirsty."
+    },
+    {
+      "id": "m07-full",
+      "en": "full",
+      "ru": "сытый",
+      "group": "Feelings",
+      "example": "I’m full."
+    },
+    {
+      "id": "m07-healthy",
+      "en": "healthy",
+      "ru": "полезный для здоровья",
+      "group": "Feelings",
+      "example": "This is a healthy meal."
+    },
+    {
+      "id": "m07-eat",
+      "en": "eat",
+      "ru": "есть",
+      "group": "Feelings",
+      "example": "I eat at home."
+    },
+    {
+      "id": "m07-drink",
+      "en": "drink",
+      "ru": "пить",
+      "group": "Feelings",
+      "example": "I drink water."
+    },
+    {
+      "id": "m07-want",
+      "en": "want",
+      "ru": "хотеть",
+      "group": "Useful words",
+      "example": "I want water."
+    },
+    {
+      "id": "m07-need",
+      "en": "need",
+      "ru": "нуждаться / нужно",
+      "group": "Useful words",
+      "example": "I need water."
+    },
+    {
+      "id": "m07-orange",
+      "en": "orange",
+      "ru": "апельсин",
+      "group": "Useful words",
+      "example": "I have an orange."
+    },
+    {
+      "id": "m07-cook",
+      "en": "cook",
+      "ru": "готовить",
+      "group": "Useful words",
+      "example": "I cook dinner."
+    },
+    {
+      "id": "m07-more",
+      "en": "more",
+      "ru": "ещё / больше",
+      "group": "Useful words",
+      "example": "No more food, thanks."
+    },
+    {
+      "id": "m07-bottle",
+      "en": "bottle",
+      "ru": "бутылка",
+      "group": "Amounts",
+      "example": "a bottle of water"
+    },
+    {
+      "id": "m07-cup",
+      "en": "cup",
+      "ru": "чашка",
+      "group": "Amounts",
+      "example": "a cup of tea"
+    },
+    {
+      "id": "m07-glass",
+      "en": "glass",
+      "ru": "стакан",
+      "group": "Amounts",
+      "example": "a glass of juice"
+    },
+    {
+      "id": "m07-bag",
+      "en": "bag",
+      "ru": "пакет / сумка",
+      "group": "Amounts",
+      "example": "a bag of rice"
+    },
+    {
+      "id": "m07-piece",
+      "en": "piece",
+      "ru": "кусочек / штука",
+      "group": "Amounts",
+      "example": "a piece of bread"
+    },
+    {
+      "id": "m07-menu",
+      "en": "menu",
+      "ru": "меню",
+      "group": "At the café",
+      "example": "Can I have the menu?"
+    },
+    {
+      "id": "m07-order",
+      "en": "order",
+      "ru": "заказ / заказывать",
+      "group": "At the café",
+      "example": "I’d like to order."
+    },
+    {
+      "id": "m07-size",
+      "en": "size",
+      "ru": "размер",
+      "group": "At the café",
+      "example": "What size?"
+    },
+    {
+      "id": "m07-small",
+      "en": "small",
+      "ru": "маленький",
+      "group": "At the café",
+      "example": "a small coffee"
+    },
+    {
+      "id": "m07-medium",
+      "en": "medium",
+      "ru": "средний",
+      "group": "At the café",
+      "example": "a medium coffee"
+    },
+    {
+      "id": "m07-large",
+      "en": "large",
+      "ru": "большой",
+      "group": "At the café",
+      "example": "a large coffee"
+    },
+    {
+      "id": "m07-price",
+      "en": "price",
+      "ru": "цена",
+      "group": "At the café",
+      "example": "What’s the price?"
+    },
+    {
+      "id": "m07-bill",
+      "en": "bill",
+      "ru": "счёт (в кафе)",
+      "group": "At the café",
+      "example": "Can I have the bill?"
+    },
+    {
+      "id": "m07-receipt",
+      "en": "receipt",
+      "ru": "чек",
+      "group": "At the café",
+      "example": "Can I have the receipt?"
+    },
+    {
+      "id": "m07-can-i-have",
+      "en": "Can I have…?",
+      "ru": "Можно мне…?",
+      "group": "Useful phrases",
+      "example": "Can I have some water?"
+    },
+    {
+      "id": "m07-i-d-like",
+      "en": "I’d like…",
+      "ru": "Я хотел бы…",
+      "group": "Useful phrases",
+      "example": "I’d like a sandwich."
+    },
+    {
+      "id": "m07-for-here-or-to-go",
+      "en": "For here or to go?",
+      "ru": "Здесь или с собой?",
+      "group": "Useful phrases",
+      "example": "To go, please."
+    },
+    {
+      "id": "m07-anything-else",
+      "en": "Anything else?",
+      "ru": "Что-нибудь ещё?",
+      "group": "Useful phrases",
+      "example": "No, thanks."
+    },
+    {
+      "id": "m07-do-you-have",
+      "en": "Do you have…?",
+      "ru": "У вас есть…?",
+      "group": "Useful phrases",
+      "example": "Do you have any juice?"
+    },
+    {
+      "id": "m07-how-much-is-it",
+      "en": "How much is it?",
+      "ru": "Сколько это стоит?",
+      "group": "Useful phrases",
+      "example": "It’s five dollars."
+    },
+    {
+      "id": "m07-can-i-pay-by-card",
+      "en": "Can I pay by card?",
+      "ru": "Можно оплатить картой?",
+      "group": "Useful phrases",
+      "example": "Yes, of course."
+    },
+    {
+      "id": "m07-can-i-have-the-receipt",
+      "en": "Can I have the receipt?",
+      "ru": "Можно чек?",
+      "group": "Useful phrases",
+      "example": "Here you are."
+    },
+    {
+      "id": "m07-could-you-repeat-that",
+      "en": "Could you repeat that?",
+      "ru": "Можете повторить?",
+      "group": "Useful phrases",
+      "example": "Sorry? Could you repeat that?"
+    },
+    {
+      "id": "m07-i-m-allergic-to",
+      "en": "I’m allergic to…",
+      "ru": "У меня аллергия на…",
+      "group": "Useful phrases",
+      "example": "I’m allergic to nuts."
+    },
+    {
+      "id": "m07-does-it-have",
+      "en": "Does it have…?",
+      "ru": "В этом есть…?",
+      "group": "Useful phrases",
+      "example": "Does it have milk?"
+    },
+    {
+      "id": "m07-no-thanks",
+      "en": "No, thanks.",
+      "ru": "Нет, спасибо.",
+      "group": "Useful phrases",
+      "example": "Anything else? — No, thanks."
+    },
+    {
+      "id": "m07-store",
+      "en": "store",
+      "ru": "магазин",
+      "group": "At the store",
+      "example": "I go to the store."
+    },
+    {
+      "id": "m07-grocery-store",
+      "en": "grocery store",
+      "ru": "продуктовый магазин",
+      "group": "At the store",
+      "example": "There is a grocery store."
+    },
+    {
+      "id": "m07-shopping-list",
+      "en": "shopping list",
+      "ru": "список покупок",
+      "group": "At the store",
+      "example": "This is my shopping list."
+    },
+    {
+      "id": "m07-cart",
+      "en": "cart",
+      "ru": "тележка",
+      "group": "At the store",
+      "example": "The apples are in the cart."
+    },
+    {
+      "id": "m07-shelf",
+      "en": "shelf",
+      "ru": "полка",
+      "group": "At the store",
+      "example": "The rice is on the shelf."
+    },
+    {
+      "id": "m07-change",
+      "en": "change",
+      "ru": "сдача",
+      "group": "At the store",
+      "example": "Here is your change."
+    },
+    {
+      "id": "m07-decaf-coffee",
+      "en": "decaf coffee",
+      "ru": "кофе без кофеина",
+      "group": "Listening",
+      "example": "I’d like a decaf coffee."
+    },
+    {
+      "id": "m07-cream",
+      "en": "cream",
+      "ru": "сливки",
+      "group": "Listening",
+      "example": "coffee with cream"
+    },
+    {
+      "id": "m07-sugar",
+      "en": "sugar",
+      "ru": "сахар",
+      "group": "Listening",
+      "example": "tea with sugar"
+    },
+    {
+      "id": "m07-donut",
+      "en": "donut",
+      "ru": "пончик",
+      "group": "Listening",
+      "example": "six donuts"
+    },
+    {
+      "id": "m07-half-a-dozen",
+      "en": "half a dozen",
+      "ru": "полдюжины / шесть",
+      "group": "Listening",
+      "example": "half a dozen donuts"
+    },
+    {
+      "id": "m07-pick",
+      "en": "pick",
+      "ru": "выбирать",
+      "group": "Listening",
+      "example": "Can I pick the donuts?"
+    },
+    {
+      "id": "m07-food-truck",
+      "en": "food truck",
+      "ru": "фургон с едой",
+      "group": "Listening",
+      "example": "There is a food truck."
+    },
+    {
+      "id": "m07-dish",
+      "en": "dish",
+      "ru": "блюдо",
+      "group": "Listening",
+      "example": "a chicken dish"
+    },
+    {
+      "id": "m07-shrimp",
+      "en": "shrimp",
+      "ru": "креветки",
+      "group": "Listening",
+      "example": "some shrimp"
+    },
+    {
+      "id": "m07-beef",
+      "en": "beef",
+      "ru": "говядина",
+      "group": "Listening",
+      "example": "some beef"
+    },
+    {
+      "id": "m07-out-of",
+      "en": "out of",
+      "ru": "нет в наличии",
+      "group": "Listening",
+      "example": "We’re out of chicken."
+    },
+    {
+      "id": "m07-dessert",
+      "en": "dessert",
+      "ru": "десерт",
+      "group": "Listening",
+      "example": "I’d like dessert."
+    },
+    {
+      "id": "n-turn",
+      "en": "turn",
+      "ru": "поворачивать",
+      "group": "Notes",
+      "example": ""
+    },
+    {
+      "id": "n-move",
+      "en": "move",
+      "ru": "двигаться",
+      "group": "Notes",
+      "example": ""
+    },
+    {
+      "id": "n-slow-down",
+      "en": "slow down",
+      "ru": "замедлиться",
+      "group": "Notes",
+      "example": ""
+    },
+    {
+      "id": "n-again",
+      "en": "again",
+      "ru": "ещё раз",
+      "group": "Notes",
+      "example": ""
+    },
+    {
+      "id": "n-now",
+      "en": "now",
+      "ru": "сейчас",
+      "group": "Notes",
+      "example": ""
+    },
+    {
+      "id": "n-right-now",
+      "en": "right now",
+      "ru": "прямо сейчас",
+      "group": "Notes",
+      "example": ""
+    },
+    {
+      "id": "n-change-places",
+      "en": "change places",
+      "ru": "поменяться местами",
+      "group": "Notes",
+      "example": ""
+    },
+    {
+      "id": "n-today",
+      "en": "today",
+      "ru": "сегодня",
+      "group": "Notes",
+      "example": ""
+    },
+    {
+      "id": "n-for-a-minute",
+      "en": "for a minute",
+      "ru": "на минуту",
+      "group": "Notes",
+      "example": ""
+    },
+    {
+      "id": "n-show",
+      "en": "show",
+      "ru": "показывать",
+      "group": "Notes",
+      "example": ""
+    },
+    {
+      "id": "n-wait",
+      "en": "wait",
+      "ru": "ждать",
+      "group": "Notes",
+      "example": ""
+    }
+  ]
+}
